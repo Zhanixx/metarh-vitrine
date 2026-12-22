@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="telas/simbolo.png" width="72" alt="" />
+  <img src="telas/simbolo.svg" width="72" alt="" />
 </p>
 
 <h1 align="center">MetaRH</h1>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="telas/inicio.png" width="860" alt="Tela inicial do MetaRH com indicadores do quadro, funil de recrutamento e pendências" />
+  <img src="telas/inicio.png" width="860" alt="Painel inicial do MetaRH com pendências, indicadores da empresa e evolução do quadro" />
 </p>
 
 Comecei o MetaRH porque o RH de uma empresa pequena costuma viver espalhado: a vaga numa
@@ -51,14 +51,14 @@ MetaRH. Cada assinatura registra data, hora, IP e o hash do arquivo, e o documen
 pode mais ser trocado.
 
 <p align="center">
-  <img src="telas/assinaturas.png" width="760" alt="Criação de um documento para assinatura com campos do colaborador" />
+  <img src="telas/assinaturas.png" width="760" alt="Documentos da empresa aguardando assinatura" />
 </p>
 
 **Portal do colaborador.** Cada pessoa vê as próprias pendências (um documento para enviar, um
 exame para agendar), os treinamentos que precisa fazer e os avisos do RH.
 
 <p align="center">
-  <img src="telas/portal.png" width="760" alt="Portal do colaborador com pendências abertas" />
+  <img src="telas/portal.png" width="760" alt="Início do colaborador com pendências, saldo de férias e atalhos" />
 </p>
 
 **Saúde ocupacional.** Exames ocupacionais (NR-7) e entregas de EPI (NR-6), com aviso de quem
